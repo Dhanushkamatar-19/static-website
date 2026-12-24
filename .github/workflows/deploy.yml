@@ -20,6 +20,5 @@ jobs:
 
       - name: Copy code from repo to S3 bucket
         run: |
-          aws s3 sync ./ s3://dhanush-bucket1904/ \
-            --exclude "*" \
-            --include "index.html"
+          aws s3 sync ./ s3://dhanush-bucket1904/ 
+            
